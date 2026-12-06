@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Termos de uso da ferramenta local de consulta de métricas do TikTok.">
+  <title>Termos de uso — Consulta de métricas do TikTok</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      line-height: 1.65;
+      color: #202124;
+      background: #f5f6f8;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main {
+      width: min(100% - 2rem, 48rem);
+      margin: 2rem auto;
+      padding: clamp(1.25rem, 5vw, 3rem);
+      background: #fff;
+      border: 1px solid #e1e4e8;
+      border-radius: 0.75rem;
+    }
+    h1, h2 { line-height: 1.25; }
+    h1 { margin-top: 0; }
+    a { color: #0759a5; }
+    a:focus-visible { outline: 3px solid #0759a5; outline-offset: 3px; }
+    .notice {
+      padding: 1rem;
+      border-left: 4px solid #8a5700;
+      background: #fff8e6;
+    }
+    footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #e1e4e8; }
+    @media (max-width: 32rem) {
+      main { width: 100%; margin: 0; border-radius: 0; border-left: 0; border-right: 0; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Termos de uso</h1>
+      <p>Ferramenta local de consulta de métricas do TikTok</p>
+    </header>
+
+    <section>
+      <h2>1. Sobre a ferramenta</h2>
+      <p>
+        Esta é uma ferramenta para computador Windows, destinada ao uso local
+        pelo proprietário da conta TikTok <strong>@tecnologiasemsegredo</strong>.
+        Ela consulta informações e métricas dos vídeos dessa conta por meio da
+        API oficial do TikTok.
+      </p>
+      <p>
+        A ferramenta usa o TikTok Login Kit Desktop com OAuth e PKCE e solicita
+        as permissões <code>user.info.basic</code> e <code>video.list</code>.
+        As consultas são somente de leitura: a ferramenta não publica, edita
+        nem apaga vídeos e não faz scraping.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Uso e autorização</h2>
+      <p>
+        A pessoa que usa a ferramenta deve autorizar o acesso à conta pelo
+        fluxo de autenticação do TikTok. A autorização pode ser revogada nas
+        configurações do TikTok.
+      </p>
+      <p>
+        O uso da API e da conta também pode estar sujeito às condições e
+        políticas do TikTok. Consulte as informações apresentadas pelo TikTok
+        durante a autorização e nas configurações da sua conta.
+      </p>
+    </section>
+
+    <section>
+      <h2>3. Armazenamento e processamento</h2>
+      <p>
+        A ferramenta armazena métricas e snapshots localmente no computador
+        usado. O token OAuth é protegido pelo Windows DPAPI. A ferramenta não
+        tem um servidor central.
+      </p>
+      <p>
+        A comunicação com o TikTok é necessária para autenticar a conta e
+        consultar os dados pela API oficial. A ferramenta não envia dados a
+        serviços de LLM na nuvem. Se a interpretação opcional for usada, ela
+        ocorre com Ollama local e dados agregados.
+      </p>
+      <p>
+        Estas páginas são hospedadas pelo GitHub Pages. A solicitação para
+        abrir uma página é atendida por essa hospedagem; o tratamento técnico
+        dessas solicitações depende do GitHub.
+      </p>
+    </section>
+
+    <section>
+      <h2>4. Contato</h2>
+      <p>
+        Para dúvidas sobre estes termos, escreva para
+        <a href="mailto:edukamkt@gmail.com">edukamkt@gmail.com</a>.
+      </p>
+    </section>
+
+    <p class="notice">
+      Este texto descreve a ferramenta com base nas informações disponíveis.
+      Não representa garantia de conformidade legal nem de aprovação pelo
+      TikTok Developer Portal.
+    </p>
+
+    <footer>
+      <nav aria-label="Páginas legais">
+        <a href="./privacy.html">Política de Privacidade</a>
+      </nav>
+    </footer>
+  </main>
+</body>
+</html>
